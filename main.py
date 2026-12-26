@@ -1,9 +1,9 @@
-"""One-line pancake recipe: ratio, leavening+acid, rest, pan heat, bubble flip cue, stiff-white trick."""
+"""Alarm clock excuse note in the clock's own voice: three rings, snooze as a fake promotion."""
 
 import os
 
-TEXT = 'Whisk 200g flour, 2 tsp baking powder, ½ tsp soda, 1 tbsp sugar, ½ tsp salt, 300ml buttermilk (2:3), yolk, 30g butter; rest lumpy 10min, fold in stiff white, med-low pan, flip when bubbles stay open.'
-# gate: one sentence, ratio 2:3, soda meets buttermilk acid, bubbles are the flip cue
+TEXT = "Excuse him: I rang at 7:00, 7:09 and 7:18, and each time he promoted me to 'five more minutes,' a title with no authority."
+# gate: single line, clock owns the blame, snooze twist at the end
 
 
 def main() -> None:
